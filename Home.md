@@ -1,1 +1,2 @@
-Welcome to the GoSample wiki!
+
+* [[Go言語]]の感想をつらつら書きました。
